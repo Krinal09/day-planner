@@ -2,7 +2,7 @@
 
 Pick a GTA city, see the week ahead, and get the best days and 2-hour slots for a showing or open house, each with a plain-English reason. Agents can save a showing. The team sees upcoming showings with the current forecast, and a flag when the weather has turned bad since booking.
 
-**Live:** `https://<your-app>.vercel.app` · **Stack:** Next.js 16 (App Router, TypeScript), Tailwind v4, Supabase Postgres, Open-Meteo, Vitest
+**Live:** `https://day-planner-krnl.vercel.app/` · **Stack:** Next.js 16 (App Router, TypeScript), Tailwind v4, Supabase Postgres, Open-Meteo, Vitest
 
 ## Run it
 
