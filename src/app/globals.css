@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: #f6f5f2;
+  color: #1c1b19;
+  -webkit-tap-highlight-color: transparent;
+}
+
+@keyframes shimmer {
+  from { background-position: -200px 0; }
+  to { background-position: calc(200px + 100%) 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #e9e7e2 0px, #f3f1ec 80px, #e9e7e2 160px);
+  background-size: 200px 100%;
+  animation: shimmer 1.2s infinite linear;
+  border-radius: 0.75rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton { animation: none; }
+}
